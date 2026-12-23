@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dacukel.github.io/sitemap.xml
+

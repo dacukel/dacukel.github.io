@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Елисеев Даниил Алексеевич — системный администратор | Проекты</title>
+<meta name="description" content="Даниил Елисеев, системный администратор из Одинцова. Мои проекты с исходным кодом и примерами — Pyrus AI Hub, PrintFleet, диагностика Windows, мониторинг фоновых задач и настройка Keenetic.">
+<link rel="canonical" href="https://dacukel.github.io/">
+<meta property="og:title" content="Даниил Елисеев · Системный администратор">
+<meta property="og:description" content="Пять проектов с кодом и примерами. Как выбирается принтер, что осталось в журнале после сбоя и когда пора проверять фоновую задачу.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://dacukel.github.io/">
+<meta name="theme-color" content="#096b65">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfilePage","url":"https://dacukel.github.io/","inLanguage":"ru","mainEntity":{"@type":"Person","@id":"https://dacukel.github.io/#person","name":"Даниил Алексеевич Елисеев","givenName":"Даниил","additionalName":"Алексеевич","familyName":"Елисеев","alternateName":["Даниил Елисеев","Daniil Eliseev","dacukel"],"jobTitle":"Системный администратор","url":"https://dacukel.github.io/","knowsAbout":["Windows Server","Active Directory","PowerShell","VMware ESXi","MikroTik","VPN","Системное администрирование"],"sameAs":["https://github.com/dacukel","https://career.habr.com/eliseevdaniil","https://setka.ru/users/81be59d5-2d2b-40c5-9e92-8748bd6ad251","https://www.linkedin.com/in/daniil-eliseev-0461b1458/"]}}
+</script>
+<script defer src="demo.js"></script>
+</head>
+<body>
+<header><nav aria-label="Основная навигация"><a class="brand" href="#person"><img src="icon.svg" width="36" height="36" alt="">dacukel</a><a href="#projects">Проекты</a><a href="#profiles">Профили</a><a href="https://github.com/dacukel">GitHub ↗</a></nav></header>
+<main>
+<section id="person">
+<div class="intro">
+<p class="pre">Системный администратор</p>
+<h1>Даниил<br>Елисеев<span>.</span></h1>
+<p>Поддерживаю серверы и сети компаний с несколькими офисами. Работаю с Windows Server, Active Directory, VMware ESXi и MikroTik, связываю филиалы через VPN.</p>
+<p>Здесь собрал свои инструменты. Три примера можно проверить прямо в браузере.</p>
+</div>
+<aside aria-label="Интерактивный пример PrintFleet">
+<div class="topline"><img src="print-fleet.svg" width="46" height="46" alt="">PrintFleet <span>Пример</span></div>
+<h2>Куда уйдёт документ?</h2>
+<p>Принтер в кабинете назначен лично, в холле — через группу. Измените приоритет группы.</p>
+<div class="row"><label for="priority">Приоритет группы</label><output id="pv" for="priority">50</output></div>
+<input id="priority" type="range" min="10" max="90" value="50" step="10">
+<label class="toggle"><input type="checkbox" checked id="direct"> Личное назначение с приоритетом 50</label>
+<div class="result" aria-live="polite"><strong id="queue">Кабинет</strong><small id="why">При равном приоритете личное назначение важнее группового.</small></div>
+</aside>
+</section>
+<section id="projects">
+<div class="section-title"><h2>Проекты</h2><span>05</span></div>
+<article id="pyrus">
+<svg class="symbol" width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><rect x="7" y="12" width="37" height="44" rx="6" fill="#096b65"/><rect x="19" y="6" width="37" height="44" rx="6" fill="#f4bf45"/><path d="M27 18h21M27 26h21M27 34h13" stroke="#674807" stroke-width="3"/></svg>
+<div><div class="stack">Python · PostgreSQL · MCP</div><h3>Pyrus AI Hub</h3>
+<p>В заявке три версии договора. Кто перенёс срок и в какой редакции появилась новая дата? Hub сохраняет историю полей и версии вложений. Через ChatGPT можно найти нужный фрагмент, открыть файл и проверить исходную задачу в Pyrus.</p>
+<p>Доступ к Pyrus только на чтение. Если документ ещё стоит в очереди на распознавание, поиск по тексту может его пропустить.</p></div>
+<a class="code" href="https://github.com/dacukel/pyrus-ai-hub" aria-label="Код Pyrus AI Hub">Код ↗</a>
+</article>
+<article id="print">
+<img class="symbol" src="print-fleet.svg" alt="" width="64" height="64">
+<div><div class="stack">C# · .NET 10</div><h3>PrintFleet</h3>
+<p>Принтер в холле назначен и группе, и всему офису. В списке он должен появиться один раз. Вынес логику выбора очереди в отдельный модуль и добавил десять проверок на дубли, отзыв правил и совпадение приоритетов.</p>
+<a href="#priority">Изменить приоритет в примере ↑</a></div>
+<a class="code" href="https://github.com/dacukel/PrintFleet" aria-label="Код PrintFleet">Код ↗</a>
+</article>
+<article id="windows">
+<img class="symbol" src="admin-tools.svg" alt="" width="64" height="64">
+<div><div class="stack">PowerShell · Windows Event Log</div><h3>Windows Reboot Timeline</h3>
+<p>После ночного перезапуска смотрю, был ли запрос на выключение и что система записала при следующей загрузке. Команда собирает события из разных источников и приводит время к UTC.</p>
+<details><summary>Сравнить два перезапуска</summary><div class="lab"><label for="log">Эпизод</label> <select id="log"><option value="planned">Вечер, 4 марта</option><option value="failed">Утро, 5 марта</option></select>
+<pre id="events">20:00:05   User32          1074
+20:00:09   EventLog        6006
+20:01:20   Kernel-General    12
+20:01:31   EventLog        6005</pre>
+<p id="interpretation" aria-live="polite">Перед остановкой журнала был запрос на выключение или перезапуск.</p></div></details></div>
+<a class="code" href="https://github.com/dacukel/windows-reboot-timeline" aria-label="Код Windows Reboot Timeline">Код ↗</a>
+</article>
+<article id="worker">
+<img class="symbol" src="worker-heartbeat.svg" alt="" width="64" height="64">
+<div><div class="stack">Python · JSON</div><h3>Worker Heartbeat</h3>
+<p>Счётчик обработанных файлов растёт, а готового отчёта всё нет. Проверяю, сколько времени прошло с последнего завершённого цикла. Порог в этом примере — одна минута.</p>
+<details><summary>Проверить границу тайм-аута</summary><div class="lab"><div class="row"><label for="age">С последнего цикла</label><output for="age" id="seconds">61 с</output></div><input id="age" min="0" max="120" type="range" value="61"><p id="verdict" aria-live="polite">Порог превышен. Стоит проверить задачу.</p></div></details></div>
+<a class="code" href="https://github.com/dacukel/worker-heartbeat" aria-label="Код Worker Heartbeat">Код ↗</a>
+</article>
+<article id="keenetic">
+<img class="symbol" src="vpn.svg" alt="" width="64" height="64">
+<div><div class="stack">Keenetic · DNS · KVAS</div><h3>Маршруты и DNS</h3>
+<p>Храню списки доменов по сервисам и заметки о настройке маршрутов. Снимок от декабря 2025 года. Перед импортом нужно сверить адреса и версию KeeneticOS.</p></div>
+<a class="code" href="https://github.com/dacukel/vpn" aria-label="Файлы для Keenetic">Файлы ↗</a>
+</article>
+<p class="note">Во всех примерах данные вымышлены. Настройки компьютера и принтеров остаются без изменений.</p>
+</section>
+</main>
+<footer id="profiles"><div><strong>Елисеев Даниил Алексеевич</strong><p>Системный администратор · Одинцово</p></div><div class="links"><a href="https://career.habr.com/eliseevdaniil">Хабр Карьера ↗</a><a href="https://setka.ru/users/81be59d5-2d2b-40c5-9e92-8748bd6ad251">Сетка ↗</a><a href="https://www.linkedin.com/in/daniil-eliseev-0461b1458/">LinkedIn ↗</a></div></footer>
+</body>
+</html>
+
