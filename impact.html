@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Сервер приложений · AdminHub</title><style>
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(92%,900px);color:#182337;background:#fff;font:16px/1.5 system-ui,sans-serif;overflow-wrap:anywhere}
+header{margin:36px 0 30px;padding-bottom:18px;border-bottom:1px solid #dfe3ec;font-weight:650;color:#5c40b6}
+h1{font-size:clamp(28px,5vw,41px);letter-spacing:-.04em;line-height:1.13;margin:0 0 10px}
+h2{font-size:20px;letter-spacing:-.02em;margin:32px 0 10px}
+code{font:15px Consolas,monospace;background:#efeefe;color:#4b348f;padding:4px 8px;border-radius:4px}
+p,small,footer{color:#566177}
+small{display:block;font-size:.9em}
+article{break-inside:avoid;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:12px;padding:17px 0;border-top:1px solid #e4e6ed}
+footer{font-size:14px;padding:20px 0 36px;border-top:1px solid #e4e6ed}
+@media(max-width:650px){article{display:block}article div+div{margin-top:7px}article small{display:inline}article small:after{content:" "}}
+@media print{header{margin:0 0 10px}body{font-size:11pt}article{padding:9px 0}h2{break-after:avoid}}
+</style></head>
+<body><header>AdminHub &nbsp; / &nbsp; Плановые работы</header>
+<main><h1>Сервер приложений</h1>
+<p><code>office-host</code> &nbsp; Главный офис</p>
+<p>При остановке ресурса могут возникнуть перебои в работе перечисленных ниже служб и устройств.</p>
+<h2>Прямые зависимости · 2</h2>
+<article>
+<div><strong>База заказов</strong><small>Главный офис</small></div>
+<div><small>Зависит от</small>Сервер приложений</div>
+<div><small>Ответственный</small>Разработка</div></article>
+<article>
+<div><strong>Учёт заказов</strong><small>Главный офис</small></div>
+<div><small>Зависит от</small>Сервер приложений</div>
+<div><small>Ответственный</small>Разработка</div></article>
+<h2>Косвенные зависимости · 3</h2>
+<article>
+<div><strong>Ночное копирование</strong><small>Главный офис</small></div>
+<div><small>Зависит от</small>База заказов</div>
+<div><small>Ответственный</small>Инфраструктура</div></article>
+<article>
+<div><strong>Рабочее место приёмки</strong><small>Склад</small></div>
+<div><small>Зависит от</small>Учёт заказов</div>
+<div><small>Ответственный</small>Поддержка</div></article>
+<article>
+<div><strong>Печать этикеток</strong><small>Склад</small></div>
+<div><small>Зависит от</small>Учёт заказов</div>
+<div><small>Ответственный</small>Не указан</div></article>
+</main><footer>По данным каталога. Для каждого ресурса показана одна кратчайшая связь.
+Ресурсы со статусом «Не используется» исключены.</footer></body></html>

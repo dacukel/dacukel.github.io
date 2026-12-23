@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Архитектура Pyrus AI Hub</title>
+  <desc id="desc">Задачи и файлы из Pyrus сохраняются в Hub. В ChatGPT можно найти запись и открыть исходный документ.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#172554"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#020617" flood-opacity=".35"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#93c5fd"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <text x="52" y="52" fill="#e0f2fe" font-family="Arial, sans-serif" font-size="24" font-weight="700">Как работает Pyrus AI Hub</text>
+  <text x="52" y="80" fill="#94a3b8" font-family="Arial, sans-serif" font-size="15">От задачи в Pyrus до ответа в ChatGPT со ссылкой на оригинал</text>
+  <g filter="url(#shadow)" font-family="Arial, sans-serif">
+    <g transform="translate(52 132)">
+      <rect width="150" height="110" rx="16" fill="#1d4ed8"/>
+      <text x="20" y="42" fill="white" font-size="18" font-weight="700">Pyrus</text>
+      <text x="20" y="69" fill="#bfdbfe" font-size="14">задачи и файлы</text>
+      <text x="20" y="90" fill="#bfdbfe" font-size="14">чтение по API</text>
+    </g>
+    <g transform="translate(258 132)">
+      <rect width="180" height="110" rx="16" fill="#334155"/>
+      <text x="20" y="38" fill="white" font-size="17" font-weight="700">Синхронизация</text>
+      <text x="20" y="66" fill="#cbd5e1" font-size="14">загрузка по частям</text>
+      <text x="20" y="87" fill="#cbd5e1" font-size="14">полная сверка</text>
+    </g>
+    <g transform="translate(494 112)">
+      <rect width="220" height="150" rx="16" fill="#0f766e"/>
+      <text x="20" y="38" fill="white" font-size="17" font-weight="700">Хранилище Hub</text>
+      <text x="20" y="68" fill="#ccfbf1" font-size="14">PostgreSQL</text>
+      <text x="20" y="90" fill="#ccfbf1" font-size="14">снимки и события</text>
+      <text x="20" y="112" fill="#ccfbf1" font-size="14">цепочки версий файлов</text>
+      <text x="20" y="134" fill="#ccfbf1" font-size="14">ссылки на задачи</text>
+    </g>
+    <g transform="translate(770 82)">
+      <rect width="180" height="95" rx="16" fill="#7c3aed"/>
+      <text x="20" y="37" fill="white" font-size="17" font-weight="700">Документы</text>
+      <text x="20" y="64" fill="#ede9fe" font-size="14">антивирус и OCR</text>
+      <text x="20" y="84" fill="#ede9fe" font-size="14">поисковый индекс</text>
+    </g>
+    <g transform="translate(770 197)">
+      <rect width="180" height="95" rx="16" fill="#be185d"/>
+      <text x="20" y="37" fill="white" font-size="17" font-weight="700">MCP v2</text>
+      <text x="20" y="64" fill="#fce7f3" font-size="14">чтение данных</text>
+      <text x="20" y="84" fill="#fce7f3" font-size="14">временные файлы</text>
+    </g>
+    <g transform="translate(1004 132)">
+      <rect width="140" height="110" rx="16" fill="#f59e0b"/>
+      <text x="20" y="42" fill="#451a03" font-size="18" font-weight="700">ChatGPT</text>
+      <text x="20" y="69" fill="#78350f" font-size="14">ответ на вопрос</text>
+      <text x="20" y="90" fill="#78350f" font-size="14">ссылка на файл</text>
+    </g>
+  </g>
+  <g stroke="#93c5fd" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <path d="M202 187 H250"/><path d="M438 187 H486"/><path d="M714 150 H762"/><path d="M714 224 H762"/><path d="M950 224 H996"/>
+  </g>
+  <text x="52" y="316" fill="#94a3b8" font-family="Arial, sans-serif" font-size="13">Администратор выбирает доступные задачи и поля. Hub не изменяет данные в Pyrus.</text>
+</svg>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Infra Atlas — карта сети трёх площадок</title>
+  <meta name="description" content="Пример сети из 12 устройств. Карта Infra Atlas с исходными таблицами и редактируемой версией для draw.io.">
+  <link rel="canonical" href="https://dacukel.github.io/map.html">
+  <link rel="icon" href="infra-atlas.svg">
+  <style>
+    *{box-sizing:border-box}
+    body{width:min(96%,1304px);margin:0 auto;font:16px/1.5 system-ui,sans-serif;color:#14263f}
+    header,footer{display:flex;align-items:center;gap:12px 26px;flex-wrap:wrap;padding:18px 2.7%}
+    header{border-bottom:1px solid #dfe5ec}
+    header a{margin-left:auto}
+    a{color:#254bb2;text-underline-offset:4px}
+    footer{border-top:1px solid #dfe5ec}
+    footer span{color:#4b5e74;margin-right:auto}
+    main img{display:block;width:100%;height:auto}
+    @media(max-width:600px){body{font-size:15px}header,footer{gap:12px}footer span{flex-basis:100%}}
+  </style>
+</head>
+<body>
+  <header><strong>Infra Atlas</strong><a href="./#atlas">Все проекты</a></header>
+  <main><a href="map.svg" aria-label="Открыть карту целиком"><img src="map.svg" width="1304" height="706" alt="Две линии VPN соединяют главный офис со студией и складом. В каждой сети по четыре устройства."></a></main>
+  <footer>
+    <span>Вымышленные данные</span>
+    <a href="https://github.com/dacukel/infra-atlas/tree/main/examples/demo">Исходные таблицы</a>
+    <a href="map.svg" download="infra-atlas.svg">Скачать SVG</a>
+    <a href="map.drawio" download="infra-atlas.drawio">Скачать для draw.io</a>
+  </footer>
+</body></html>

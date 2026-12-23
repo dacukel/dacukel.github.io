@@ -1,7 +1,14 @@
-# Даниил Елисеев · проекты
+# Даниил Елисеев · системный администратор
 
-[Открыть портфолио](https://dacukel.github.io/) · [Перейти к репозиториям](https://github.com/dacukel?tab=repositories)
+[Сайт](https://dacukel.github.io/) · [Проекты](https://github.com/dacukel)
 
-На сайте семь проектов. Можно [проверить выгрузку каталога](https://dacukel.github.io/catalog/), [посмотреть отчёт по перезапускам Windows](https://dacukel.github.io/reboot.html) или [поменять условия в трёх примерах](https://dacukel.github.io/#examples).
+Сайт открывается без сборки. Главная страница работает без JavaScript. Для примеров использованы вымышленные устройства, учётные записи и события.
 
-Страницы открываются без сборки. В `catalog/` лежит браузерная версия [AdminHub CSV](https://github.com/dacukel/adminhub-csv). Файл `reboot.html` получен из тестового CSV с помощью [Windows Reboot Timeline](https://github.com/dacukel/windows-reboot-timeline). Все исходные примеры вымышлены.
+| Файл | Как получен |
+|---|---|
+| [pyrus.svg](pyrus.svg) | Схема из [Pyrus AI Hub](https://github.com/dacukel/pyrus-ai-hub) |
+| [impact.html](impact.html) | Отчёт [AdminHub](https://github.com/dacukel/adminhub) по серверу `office-host` после пробного восстановления базы в [Backup Audit](https://github.com/dacukel/backup-audit) |
+| [map.html](map.html), [map.svg](map.svg) и [map.drawio](map.drawio) | Три площадки из [Infra Atlas](https://github.com/dacukel/infra-atlas/tree/main/examples) |
+| [print.html](print.html) | Сверка трёх сеансов в [PrintFleet](https://github.com/dacukel/PrintFleet) |
+| [reboot.html](reboot.html) | Тестовый журнал из [Windows Reboot Timeline](https://github.com/dacukel/windows-reboot-timeline) |
+| [catalog](catalog/) | Браузерная версия [AdminHub CSV](https://github.com/dacukel/adminhub-csv) |

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<title>AdminHub</title>
+<defs><linearGradient id="a" x1="0" x2=".8" y1="0" y2="1"><stop stop-color="#8560ed"/><stop offset="1" stop-color="#382495"/></linearGradient></defs>
+<rect x="3" y="3" width="122" height="122" rx="30" fill="url(#a)"/>
+<path d="M37 34V27Q37 20 44 20H84Q91 20 91 27V34" fill="#c6bcff"/>
+<rect x="26" y="30" width="76" height="40" rx="9" fill="#ddd7ff" stroke="#573ebc" stroke-width="4"/>
+<rect x="17" y="45" width="94" height="60" rx="12" fill="white" stroke="#573ebc" stroke-width="4"/>
+<path d="M50 63H78M39 86V81H89V86M64 70V86" stroke="#5131b6" stroke-width="5" stroke-linecap="round" fill="none"/>
+<g fill="#5131b6"><circle cx="39" cy="87" r="6"/><circle cx="64" cy="87" r="6"/><circle cx="89" cy="87" r="6"/></g>
+</svg>
