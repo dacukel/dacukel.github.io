@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<title>Конвертер VLESS для XKeen</title>
+<defs><linearGradient id="o" x1="0" x2="0.9" y1="0" y2="1"><stop stop-color="#114578"/><stop offset="1" stop-color="#071832"/></linearGradient></defs>
+<rect x="3" y="3" width="122" height="122" rx="30" fill="url(#o)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M25 35H38C55 35 73 93 90 93H102" stroke="#61ddda" stroke-width="10"/>
+<path d="M25 93H38C55 93 73 35 90 35H100" stroke="#0f2a4b" stroke-width="19"/>
+<path d="M25 93H38C55 93 73 35 90 35H100M88 22L102 35L88 48" stroke="#fff" stroke-width="10"/>
+<circle cx="27" cy="35" r="9" stroke="#61ddda" stroke-width="6" fill="#114578"/>
+<circle cx="101" cy="93" r="9" stroke="#61ddda" stroke-width="6" fill="#071832"/>
+</g></svg>

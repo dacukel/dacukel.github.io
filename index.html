@@ -12,12 +12,12 @@
 <meta name="google-site-verification" content="quueIIrss37w0Dr6EoWjYwc8i8Lb-X_nXf9fR_TTaj0">
 <link rel="icon" href="icon.svg?v=ab1d6e3e1" type="image/svg+xml">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfilePage","url":"https://dacukel.github.io/","inLanguage":"ru","mainEntity":{"@type":"Person","@id":"https://dacukel.github.io/#person","name":"Даниил Алексеевич Елисеев","givenName":"Даниил","additionalName":"Алексеевич","familyName":"Елисеев","alternateName":["Даниил Елисеев","Daniil Eliseev","dacukel"],"jobTitle":"Системный администратор","url":"https://dacukel.github.io/","knowsAbout":["Windows Server","Active Directory","PowerShell","VMware ESXi","MikroTik","VPN","Системное администрирование"],"sameAs":["https://github.com/dacukel","https://career.habr.com/eliseevdaniil","https://setka.ru/users/81be59d5-2d2b-40c5-9e92-8748bd6ad251","https://www.linkedin.com/in/daniil-eliseev-0461b1458/"]}}
+{"@context":"https://schema.org","@type":"ProfilePage","url":"https://dacukel.github.io/","inLanguage":"ru","mainEntity":{"@type":"Person","@id":"https://dacukel.github.io/#person","name":"Даниил Алексеевич Елисеев","givenName":"Даниил","additionalName":"Алексеевич","familyName":"Елисеев","alternateName":["Даниил Елисеев","Daniil Eliseev","dacukel"],"jobTitle":"Системный администратор","url":"https://dacukel.github.io/","knowsAbout":["Windows Server","Active Directory","PowerShell","VMware ESXi","MikroTik","VPN","Keenetic","XKeen","Pyrus","Системное администрирование"],"sameAs":["https://github.com/dacukel","https://career.habr.com/eliseevdaniil","https://setka.ru/users/81be59d5-2d2b-40c5-9e92-8748bd6ad251","https://www.linkedin.com/in/daniil-eliseev-0461b1458/"]}}
 </script>
-<meta name="description" content="Даниил Елисеев, системный администратор. Мои проекты с исходным кодом — Pyrus AI Hub, AdminHub, Infra Atlas, PrintFleet и Backup Audit.">
-<meta property="og:description" content="Даниил Елисеев, системный администратор. Мои проекты с исходным кодом — Pyrus AI Hub, AdminHub, Infra Atlas, PrintFleet и Backup Audit.">
+<meta name="description" content="Даниил Елисеев, системный администратор. Поиск по документам Pyrus из ChatGPT и настройка VPN на Keenetic с помощью XKeen.">
+<meta property="og:description" content="Даниил Елисеев, системный администратор. Поиск по документам Pyrus из ChatGPT и настройка VPN на Keenetic с помощью XKeen.">
 <meta name="theme-color" content="#111d31">
-<link rel="stylesheet" href="style.css?v=b2271325e8">
+<link rel="stylesheet" href="style.css?v=da6a96a21">
 </head>
 <body>
 <header id="person">
@@ -36,54 +36,24 @@
 </div>
 </header>
 <main id="projects">
-<h2>Проекты</h2>
+<h2>Мои проекты</h2>
 <article id="pyrus">
-  <img width="58" height="58" src="pyrus.png?v=d32a128b28" alt="">
+  <img src="pyrus.png?v=d32a128b2" width="62" height="62" alt="">
   <div>
     <h3><a href="https://github.com/dacukel/pyrus-ai-hub">Pyrus AI Hub</a></h3>
-    <p>Поиск по заявкам и документам Pyrus из ChatGPT. Можно проверить историю правок и открыть нужную версию файла.</p>
+    <p>Я связал Pyrus с ChatGPT. Теперь по фразе из договора могу найти нужную версию файла и открыть задачу, где его согласовывали.</p>
+    <div class="links"><a href="https://github.com/dacukel/pyrus-ai-hub">Код на GitHub</a><a href="pyrus.svg?v=62c5db7ba">Схема работы</a></div>
   </div>
-  <div class="links"><a href="pyrus.svg">Схема работы</a><a href="https://github.com/dacukel/pyrus-ai-hub" aria-label="Pyrus AI Hub на GitHub">Код ↗</a></div>
 </article>
-<article id="adminhub">
-  <img width="58" height="58" src="adminhub.svg?v=91126acea0" alt="">
+<article id="xkeen">
+  <img src="xkeen.svg?v=48a6867da" width="62" height="62" alt="">
   <div>
-    <h3><a href="https://github.com/dacukel/adminhub">AdminHub</a></h3>
-    <p>Каталог серверов и сервисов. Перед перезагрузкой показывает, какие службы зависят от сервера и кого предупредить.</p>
+    <h3><a href="https://github.com/dacukel/xkeen-config">Конвертер VLESS для XKeen</a></h3>
+    <p>Написал программу для настройки VPN на роутерах Keenetic. Вставляю ссылку VLESS, и программа сама переносит адрес сервера, порт и остальные параметры в <code>04_outbounds.json</code>. Всё работает на моём компьютере.</p>
+    <div class="links"><a href="https://github.com/dacukel/xkeen-config">Код на GitHub</a><a href="https://github.com/dacukel/xkeen-config/blob/main/examples/04_outbounds.json">Пример файла</a></div>
   </div>
-  <div class="links"><a href="impact.html">Отчёт по серверу</a><a href="https://github.com/dacukel/adminhub" aria-label="AdminHub на GitHub">Код ↗</a></div>
 </article>
-<article id="atlas">
-  <img width="58" height="58" src="infra-atlas.svg?v=4f6f949645" alt="">
-  <div>
-    <h3><a href="https://github.com/dacukel/infra-atlas">Infra Atlas</a></h3>
-    <p>Строит карту сети по списку устройств и связей. Находит совпадающие адреса и показывает, что изменилось с прошлой проверки.</p>
-  </div>
-  <div class="links"><a href="map.html">Карта сети</a><a href="https://github.com/dacukel/infra-atlas" aria-label="Infra Atlas на GitHub">Код ↗</a></div>
-</article>
-<article id="print">
-  <img width="58" height="58" src="print-fleet.svg?v=abb20ad0b5" alt="">
-  <div>
-    <h3><a href="https://github.com/dacukel/PrintFleet">PrintFleet</a></h3>
-    <p>Сверяет назначенные принтеры с теми, что видит сотрудник в Windows и на терминальном сервере.</p>
-  </div>
-  <div class="links"><a href="print.html">Отчёт о печати</a><a href="https://github.com/dacukel/PrintFleet" aria-label="PrintFleet на GitHub">Код ↗</a></div>
-</article>
-<article id="backup">
-  <img width="58" height="58" src="backup-audit.svg?v=18647057d8" alt="">
-  <div>
-    <h3><a href="https://github.com/dacukel/backup-audit">Backup Audit</a></h3>
-    <p>Создаёт копию работающей базы SQLite, разворачивает её отдельно и проверяет связи и количество записей.</p>
-  </div>
-  <div class="links"><a href="https://github.com/dacukel/backup-audit#проверка-sqlite">Восстановление</a><a href="https://github.com/dacukel/backup-audit" aria-label="Backup Audit на GitHub">Код ↗</a></div>
-</article>
-<section><h2>Утилиты</h2>
-<div class="utilities">
-<a id="windows" href="reboot.html"><img width="32" height="32" src="admin-tools.svg?v=ce88581228" alt="">Перезагрузки Windows <span>↗</span></a>
-<a id="csv" href="catalog/"><img width="32" height="32" src="adminhub-csv.svg?v=4630957fed" alt="">Проверка таблиц <span>↗</span></a>
-</div>
-</section>
 </main>
-<footer id="profiles"><span>Елисеев Даниил Алексеевич</span><a href="portfolio.pdf">Портфолио в PDF</a><a href="https://github.com/dacukel?tab=repositories">Все репозитории ↗</a></footer>
+<footer id="profiles"><span>Елисеев Даниил Алексеевич</span><a href="portfolio.pdf?v=23441963f">Портфолио в PDF</a></footer>
 </body>
 </html>
