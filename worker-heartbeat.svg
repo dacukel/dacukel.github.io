@@ -1,3 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"><title>Worker Heartbeat</title><defs><linearGradient id="bg" x1="0" x2="0.8" y1="0" y2="1"><stop stop-color="#ffae36"/><stop offset="1" stop-color="#ee481b"/></linearGradient></defs><rect x="3" y="3" width="122" height="122" rx="30" fill="url(#bg)"/><path d="M32 36a43 43 0 1 1-7 47" fill="none" stroke="#97380e" stroke-width="11" stroke-linecap="round"/>
-<path fill="#fff3db" d="M28 13v31h31z"/>
-<path d="M16 66h26l10-17 13 36 11-26 6 7h15" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="96" cy="66" r="6" fill="#fff"/></svg>

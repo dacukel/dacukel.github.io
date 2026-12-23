@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"><title>Windows Reboot Timeline</title><defs><linearGradient id="bg" x1="0" x2="0.8" y1="0" y2="1"><stop stop-color="#268aff"/><stop offset="1" stop-color="#1839b1"/></linearGradient></defs><rect x="3" y="3" width="122" height="122" rx="30" fill="url(#bg)"/><path fill="#0c2885" d="M18 37h92v63H18z"/><rect x="14" y="27" width="100" height="71" rx="12" fill="#eefaff"/>
-<path d="M14 48v-9q0-12 12-12h76q12 0 12 12v9z" fill="#142864"/>
-<g fill="#9adfff"><circle cx="26" cy="38" r="3"/><circle cx="36" cy="38" r="3"/><circle cx="46" cy="38" r="3"/></g>
-<path d="M26 73h15l8-13 12 24 11-27 9 16h21" stroke="#1b62e8" fill="none" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="81" cy="73" r="6" fill="#00b6d6"/></svg>
