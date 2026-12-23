@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Запуски и выключения Windows · 2026-03-04 — 2026-03-05</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#17243a;--sub:#4c5f78;--line:#dce4ef;--blue:#174dc3;--pale:#eaf1ff}
+body{margin:0;color:var(--ink);background:#f4f7fc;font:15px/1.5 "Segoe UI",sans-serif}
+main{max-width:1180px;margin:auto;padding:36px 24px}
+h1,h2,p{margin:0}h1{font-size:clamp(25px,3vw,34px);line-height:1.2;letter-spacing:-.03em;margin:8px 0}
+h2{font-size:20px;letter-spacing:-.02em}
+header,.topline,.controls{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{border-top:4px solid var(--blue);padding-top:26px;margin-bottom:26px}
+.brand{font-size:12px;letter-spacing:.13em;color:var(--blue);font-weight:700}
+.muted,small,header p,details p{color:var(--sub)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.card,section{background:white;border:1px solid var(--line);border-radius:13px}
+.card{padding:18px 20px;display:flex;flex-direction:column;justify-content:space-between;font-size:14px}
+.card strong{display:block;font-size:34px;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.card.em{color:white;background:var(--blue);border-color:var(--blue)}
+.note{margin:12px 0 24px;font-size:14px;color:var(--sub)}
+.topline{padding:20px 20px 12px}
+.controls{padding:4px 20px 20px;align-items:flex-end;justify-content:flex-start;gap:10px}
+button,select,input{font:inherit;color:inherit;background:white;border:1px solid #becce0;border-radius:7px;min-height:38px;padding:7px 10px}
+label{display:flex;flex-direction:column;gap:5px;font-weight:600;font-size:13px}
+select,input{font-size:14px;font-weight:400}
+button{cursor:pointer;color:var(--blue);font-weight:600;font-size:14px}
+button:hover{background:var(--pale)}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+#code{max-width:100px}#print{background:var(--blue);color:white;padding:8px 20px}#print:hover{background:#123d9b}
+#focus{background:var(--pale);margin:0 20px 16px}
+.scroll{overflow:auto;max-height:68vh;border-top:1px solid var(--line);border-radius:0 0 13px 13px}
+table{width:100%;border-spacing:0;border-collapse:separate;text-align:left;font-size:14px}
+th,td{padding:13px 14px;vertical-align:middle}th{position:sticky;top:0;background:#f1f5fb;font-size:13px;color:var(--sub)}
+td{border-top:1px solid var(--line)}tbody tr:hover{background:#f7faff}
+.stamp,.code,.group{font-family:Consolas,monospace;font-variant-numeric:tabular-nums}
+.stamp{white-space:nowrap;color:var(--sub)}.stamp b,.code{color:var(--ink)}
+small{display:block;font-size:12px;overflow-wrap:anywhere}
+.group,.tag{font-size:13px;border-radius:6px;white-space:nowrap;padding:4px 8px;display:inline-block}
+.group{background:var(--pale);border:0;min-height:30px}
+.tag{color:var(--sub);background:#f1f4f9}
+[data-kind="alert"] .tag{background:#ffe9d6;color:#813604}
+[data-kind="boot"] .tag{background:var(--pale);color:var(--blue)}
+[data-kind="orphan"] .tag{background:#fff2cb;color:#714d00}
+#empty,noscript{padding:26px 20px;color:var(--sub)}
+details{padding:18px 4px;font-size:14px}summary{cursor:pointer;color:var(--blue);font-weight:600}
+details p{margin:8px 0;max-width:90ch}
+@media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}.stamp b{display:block}.controls label{flex:1}#code{max-width:100%}}
+@media(max-width:520px){main{padding:16px 10px}.card{padding:12px}.cards{gap:8px}.controls,.topline{padding-left:12px;padding-right:12px}.controls label{min-width:125px}}
+@media print{
+  body,main{background:white;margin:0;padding:0}.controls,#print,details{display:none}
+  .scroll{overflow:visible;max-height:none}th{position:static}thead{display:table-header-group}
+  tr{break-inside:avoid}td,th{padding:5px}table,.stamp,.tag,.group,small{font-size:10px}
+  .card.em,.group,.tag{color:var(--ink);background:white}.cards{grid-template-columns:repeat(4,1fr)}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div>
+    <div class="brand">WINDOWS REBOOT TIMELINE</div>
+    <h1>Запуски и выключения Windows</h1>
+    <p>2026-03-04 — 2026-03-05 &nbsp;·&nbsp; UTC &nbsp;·&nbsp; Событий в отчёте — 10</p>
+  </div>
+  <button type="button" id="print">Печать / PDF</button>
+</header>
+<div class="cards" aria-label="Сводка по всему журналу">
+  <div class="card"><span>Запуски ОС</span><strong id="boots">2</strong></div>
+  <div class="card em"><span>Из них после сбоя</span><strong id="flagged">1</strong></div>
+  <div class="card"><span>Начало выключения</span><strong id="stops">1</strong></div>
+  <div class="card"><span>Сигналы без привязки</span><strong id="unmatched">0</strong></div>
+</div>
+<p class="note">Сводка охватывает весь файл. Записи 41 и 6008 возле одного запуска учитываются вместе. Время записи может быть позже самого сбоя.</p>
+<section>
+  <div class="topline">
+    <h2>Хронология</h2>
+    <span class="muted" id="count" aria-live="polite">Показано 10 из 10</span>
+  </div>
+  <div class="controls">
+    <label>С даты UTC<input type="date" id="from"></label>
+    <label>По дату UTC<input type="date" id="to"></label>
+    <label>События
+      <select id="kind">
+        <option value="">Все категории</option>
+        <option value="allboots">Все запуски</option>
+        <option value="alert">Запуски после сбоя</option>
+        <option value="stop">Выключения</option>
+        <option value="orphan">Без привязки</option>
+        <option value="request">Запросы</option>
+        <option value="detail">Диагностика</option>
+        <option value="log">Служба журнала</option>
+      </select>
+    </label>
+    <label>Код<input type="search" inputmode="numeric" id="code" placeholder="Все"></label>
+    <button id="reset" type="button">Сбросить</button>
+  </div>
+  <button id="focus" type="button" hidden></button>
+  <noscript>Для фильтров нужен JavaScript. Ниже все события.</noscript>
+  <div class="scroll" tabindex="0" role="region" aria-label="Записи журнала">
+  <table>
+    <thead><tr><th>Дата и время UTC</th><th>Эпизод</th><th>Категория</th><th>Код</th><th>Событие и источник</th></tr></thead>
+    <tbody id="events"><tr data-kind='request' data-day='2026-03-04' data-code='1074' data-group=''><td class='stamp'>2026-03-04 <b>20:00:05.000</b></td><td><span class="muted">—</span></td><td><span class='tag'>Запрос</span></td><td class='code'>1074</td><td>Запрошено выключение или перезапуск<small>User32</small></td></tr>
+<tr data-kind='stop' data-day='2026-03-04' data-code='109' data-group='S1'><td class='stamp'>2026-03-04 <b>20:00:06.000</b></td><td><button class='group' type='button' data-focus='S1'>S1</button></td><td><span class='tag'>Выключение</span></td><td class='code'>109</td><td>Ядро начало выключение<small>Microsoft-Windows-Kernel-Power</small></td></tr>
+<tr data-kind='stop' data-day='2026-03-04' data-code='13' data-group='S1'><td class='stamp'>2026-03-04 <b>20:00:08.000</b></td><td><button class='group' type='button' data-focus='S1'>S1</button></td><td><span class='tag'>Выключение</span></td><td class='code'>13</td><td>Начало выключения системы<small>Microsoft-Windows-Kernel-General</small></td></tr>
+<tr data-kind='log' data-day='2026-03-04' data-code='6006' data-group=''><td class='stamp'>2026-03-04 <b>20:00:09.000</b></td><td><span class="muted">—</span></td><td><span class='tag'>Журнал</span></td><td class='code'>6006</td><td>Служба журнала остановлена<small>EventLog</small></td></tr>
+<tr data-kind='boot' data-day='2026-03-04' data-code='12' data-group='B1'><td class='stamp'>2026-03-04 <b>20:01:20.000</b></td><td><button class='group' type='button' data-focus='B1'>B1</button></td><td><span class='tag'>Запуск</span></td><td class='code'>12</td><td>Запуск операционной системы<small>Microsoft-Windows-Kernel-General</small></td></tr>
+<tr data-kind='log' data-day='2026-03-04' data-code='6005' data-group=''><td class='stamp'>2026-03-04 <b>20:01:31.000</b></td><td><span class="muted">—</span></td><td><span class='tag'>Журнал</span></td><td class='code'>6005</td><td>Служба журнала запущена<small>EventLog</small></td></tr>
+<tr data-kind='alert' data-day='2026-03-05' data-code='12' data-group='B2'><td class='stamp'>2026-03-05 <b>04:14:55.000</b></td><td><button class='group' type='button' data-focus='B2'>B2</button></td><td><span class='tag'>После сбоя</span></td><td class='code'>12</td><td>Запуск операционной системы<small>Microsoft-Windows-Kernel-General</small></td></tr>
+<tr data-kind='alert' data-day='2026-03-05' data-code='41' data-group='B2'><td class='stamp'>2026-03-05 <b>04:14:59.000</b></td><td><button class='group' type='button' data-focus='B2'>B2</button></td><td><span class='tag'>После сбоя</span></td><td class='code'>41</td><td>Предыдущий сеанс завершился некорректно<small>Microsoft-Windows-Kernel-Power</small></td></tr>
+<tr data-kind='log' data-day='2026-03-05' data-code='6005' data-group=''><td class='stamp'>2026-03-05 <b>04:15:06.000</b></td><td><span class="muted">—</span></td><td><span class='tag'>Журнал</span></td><td class='code'>6005</td><td>Служба журнала запущена<small>EventLog</small></td></tr>
+<tr data-kind='alert' data-day='2026-03-05' data-code='6008' data-group='B2'><td class='stamp'>2026-03-05 <b>04:15:12.000</b></td><td><button class='group' type='button' data-focus='B2'>B2</button></td><td><span class='tag'>После сбоя</span></td><td class='code'>6008</td><td>Обнаружено неожиданное выключение<small>EventLog</small></td></tr>
+</tbody>
+  </table>
+  <p id="empty" hidden>Подходящих событий нет.</p>
+  </div>
+</section>
+<details open>
+  <summary>Как читать отчёт</summary>
+  <p>Нажмите номер эпизода, чтобы собрать его записи. Кнопка над таблицей вернёт полный список. Печать сохраняет выбранные строки и общую сводку.</p>
+  <p><b>B — загрузка.</b> Отдельная отметка времени события 12 открывает эпизод. Для 41 и 6008 берётся ближайшее событие 12 в пределах пяти минут до или после записи. При равном расстоянии выбирается более раннее. Привязка приблизительна.</p>
+  <p><b>S — выключение.</b> События 13 и 109 за пять минут от первого образуют группу. Запуск ОС прерывает группу. Запрос 1074 и остановка службы журнала сами по себе не подтверждают выключение.</p>
+  <p><b>Без привязки.</b> Здесь отдельно учтены строки 41 и 6008, для которых поблизости нет записи о запуске. Число сбоев по ним неизвестно. Причину сбоя нужно проверять отдельно.</p>
+</details>
+</main>
+<script>
+(() => {
+  const el = id => document.getElementById(id);
+  const rows = Array.from(el('events').rows);
+  const fields = ['from', 'to', 'kind', 'code'].map(el);
+  let group = '';
+  function apply() {
+    const [from, to, kind, code] = fields.map(field => field.value.trim());
+    let visible = 0;
+    for (const row of rows) {
+      const data = row.dataset;
+      const category = !kind || kind === data.kind ||
+        (kind === 'allboots' && (data.kind === 'alert' || data.kind === 'boot'));
+      row.hidden = !(category && (!group || data.group === group) &&
+        (!from || data.day >= from) && (!to || data.day <= to) && (!code || data.code === code));
+      if (!row.hidden) visible++;
+    }
+    el('count').textContent = 'Показано ' + visible + ' из ' + rows.length;
+    el('empty').hidden = visible > 0;
+    el('focus').hidden = !group;
+    el('focus').textContent = group ? 'Эпизод ' + group + ' · Показать все ×' : '';
+  }
+  function select(id) {
+    group = id;
+    for (const field of fields) field.value = '';
+    apply();
+    document.querySelector('.scroll').scrollTop = 0;
+  }
+  for (const field of fields) field.addEventListener('input', apply);
+  el('reset').addEventListener('click', () => select(''));
+  el('focus').addEventListener('click', () => select(''));
+  el('events').addEventListener('click', event => {
+    const button = event.target.closest('button[data-focus]');
+    if (button) select(button.dataset.focus);
+  });
+  el('print').addEventListener('click', () => window.print());
+  apply();
+})();
+</script>
+</body>
+</html>

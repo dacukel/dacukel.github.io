@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<title>AdminHub CSV — проверка каталога ресурсов перед импортом</title>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="ui.css">
+<script defer src="catalog.js"></script><script defer src="app.js"></script></head>
+<body><header><nav><img src="mark.svg" height="41" width="41" alt=""><b>AdminHub CSV</b><a href="https://github.com/dacukel/adminhub-csv">Исходный код ↗</a></nav></header>
+<main><p class="eyebrow">Инвентаризация / Проверка данных</p>
+<h1>Проверка каталога ресурсов</h1>
+<p>Выберите выгрузку из Excel или проверьте пример. Файл остаётся в браузере. До 2 МиБ, 5 000 записей и 64 колонок.</p>
+<section class="box">
+<div class="line"><label class="picker">Открыть файл<input type="file" id="file" accept=".csv,.tsv,.txt"></label><button id="sample">Вернуть пример</button><button id="clear">Очистить</button>
+<label>Кодировка <select id="charset"><option value="auto">Авто</option><option value="utf-8">UTF-8</option><option value="windows-1251">Windows-1251</option></select></label>
+<label>Разделитель <select id="separator"><option value="auto">Авто</option><option value=";">Точка с запятой</option><option value=",">Запятая</option><option value="tab">Табуляция</option></select></label>
+</div><p id="fileinfo"></p><div id="error" role="alert"></div>
+<div id="workspace" hidden>
+<h2>Сопоставление колонок</h2><p>Проверьте назначение каждого поля. Неизвестные колонки пропускаются. Для строк с ошибками можно скачать отдельный список замечаний.</p>
+<div id="mapping"></div>
+</div></section>
+<section id="results" class="box" hidden>
+<div class="line"><h2>Предпросмотр</h2><span id="counts" aria-live="polite"></span><label><input id="errorsOnly" type="checkbox"> Только с ошибками</label></div>
+<p id="schema" role="alert"></p>
+<div class="table"><table><thead id="head"></thead><tbody id="body"></tbody></table></div>
+<div class="line pagination"><button id="prev">← Назад</button><span id="range"></span><button id="next">Вперёд →</button></div>
+<div class="line"><button class="primary" id="csv">Скачать готовые строки · CSV</button><button id="json">Скачать JSON</button><button id="issues">Скачать замечания</button></div>
+</section>
+<footer>В выгрузку попадают только сопоставленные поля записей без замечаний. Перед импортом проверьте идентификаторы и колонки, назначенные вручную. Не открывайте файлы с паролями и секретами.</footer>
+</main></body></html>

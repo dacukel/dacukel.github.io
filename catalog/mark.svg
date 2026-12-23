@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"><title>AdminHub CSV</title><defs><linearGradient id="bg" x1="0" x2="0.8" y1="0" y2="1"><stop stop-color="#ad70ff"/><stop offset="1" stop-color="#4822c6"/></linearGradient></defs><rect x="3" y="3" width="122" height="122" rx="30" fill="url(#bg)"/><path fill="#e1ccff" d="M24 17h55l24 24v58a10 10 0 0 1-10 10H34a10 10 0 0 1-10-10z"/><path fill="#fff" d="M24 17h55v25h24v10H24z"/><path fill="#5b2fb5" d="M79 17l24 25H79z"/>
+<path d="M25 51h77M25 69h77M25 87h77M48 51v57M78 51v57" stroke="#6339d0" stroke-width="4"/>
+<path d="M66 79h42m-11-12 12 12-12 12" stroke="#381b8b" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M66 79h42m-11-12 12 12-12 12" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>

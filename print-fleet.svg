@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"><title>PrintFleet</title><defs><linearGradient id="y" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f2d254"/><stop offset="1" stop-color="#ffac46"/></linearGradient></defs><path fill="#096b65" d="M37 18h54v33H37z"/><rect fill="url(#y)" x="14" y="39" rx="13" width="100" height="51"/><circle cx="95" cy="55" r="4" fill="#096b65"/><path fill="#096b65" d="M32 68h64v42H32z"/><path stroke="#fff" stroke-width="4" d="M43 81h42M43 93h30"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"><title>PrintFleet</title><defs><linearGradient id="bg" x1="0" x2="0.8" y1="0" y2="1"><stop stop-color="#ff684c"/><stop offset="1" stop-color="#be164b"/></linearGradient></defs><rect x="3" y="3" width="122" height="122" rx="30" fill="url(#bg)"/><path fill="#661932" d="M37 18h54l12 12v41H37z"/>
+<path fill="white" d="M35 17h48l10 10v32H35z"/><path fill="#ffb5af" d="M83 17v11h10z"/>
+<rect fill="#4a1534" x="16" y="41" width="96" height="48" rx="13"/>
+<rect x="22" y="46" width="84" height="32" rx="9" fill="#792446"/>
+<circle cx="94" cy="55" r="4" fill="#ff936a"/><path fill="#2b142b" d="M28 66h72v16H28z"/>
+<path fill="#ffc9bb" d="M37 82h54v24H37z"/><path fill="white" d="M35 71h58v32H35z"/>
+<path stroke="#d7254f" stroke-width="4" stroke-linecap="round" d="M45 80h20M45 90h37"/></svg>
